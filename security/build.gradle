@@ -1,0 +1,7 @@
+// This module inherits plugins and common dependencies from root build.gradle
+
+dependencies {
+    // Add module-specific dependencies here if needed
+    implementation 'org.springframework.boot:spring-boot-starter-security'
+
+}

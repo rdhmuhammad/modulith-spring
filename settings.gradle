@@ -1,0 +1,5 @@
+rootProject.name = 'modulith-spring'
+include 'application'
+include 'api'
+include 'security'
+include 'frontend'
